@@ -22,6 +22,12 @@
 <img src="https://img.shields.io/badge/🟢_Open_to_Freelance-0EA5E9?style=flat-square" alt="Open to freelance"/>
 <img src="https://komarev.com/ghpvc/?username=Hamzaviour&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile views"/>
 
+<br/><br/>
+
+<a href="https://github.com/Hamzaviour/Hamzaviour/blob/main/assets/hamza-intro.mp4"><img src="https://raw.githubusercontent.com/Hamzaviour/Hamzaviour/main/assets/hamza-intro.webp" width="85%" alt="Video introduction: Hamza, full stack and AI engineer based in Lahore"/></a>
+
+<sub>🔊 <a href="https://github.com/Hamzaviour/Hamzaviour/blob/main/assets/hamza-intro.mp4">Watch with sound</a></sub>
+
 </div>
 
 <br/>
